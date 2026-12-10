@@ -1,0 +1,5 @@
+opencv-python
+mediapipe<0.11
+numpy
+comtypes; platform_system == "Windows"
+pycaw; platform_system == "Windows"
